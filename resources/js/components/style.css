@@ -1,0 +1,28 @@
+/* Styles pour les items de navigation actifs */
+.menu-item-active {
+    background-color: #f3f4f6; /* gris clair */
+    color: #3b82f6; /* bleu clair */
+}
+
+.menu-item-inactive {
+    color: #000000; /* noir */
+}
+
+.menu-item-inactive:hover {
+    background-color: #f9fafb; /* gris très clair au survol */
+}
+
+/* Assurer que le texte reste noir */
+.sidebar-content {
+    color: #000000;
+}
+
+/* Style pour les icônes dans l'état actif */
+.menu-item-active svg {
+    color: #3b82f6; /* bleu clair pour les icônes actives */
+}
+
+/* Style pour les icônes inactives */
+.menu-item-inactive svg {
+    color: #000000; /* noir pour les icônes inactives */
+}
